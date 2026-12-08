@@ -165,7 +165,8 @@
 			<id root="1.2.250.1.71.4.2.1" extension="801234567897"/>
 			<!-- Profession -->
 			<code code="G15_10/SM26" codeSystem="1.2.250.1.213.1.1.4.5"
-				displayName="Médecin - Qualifié en Médecine Générale (SM)"/> 
+				displayName="Médecin - Qualifié en Médecine Générale (SM)"/>
+			<!--<code nullFlavor="NA"/>-->
 			<!-- <code code="72" codeSystem="1.2.250.1.213.1.6.1.109"
 				displayName="Psychothérapeute"/> -->
 			<addr>
@@ -1861,8 +1862,8 @@
 												codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
 											<text><reference value="#problem-001-statut-clinique"/></text>
 											<statusCode code="completed"/>
-											<value xsi:type="CE" code="84387000" displayName="asymptomatique"
-												codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+											<value xsi:type="CE" code="162467007" displayName="absence de symptômes"
+												codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED_CT"/>
 										</observation>
 									</entryRelationship>
 									<!-- FR-Certitude -->
@@ -1968,8 +1969,8 @@
 												codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
 											<text><reference value="#problem-002-statut-clinique"/></text>
 											<statusCode code="completed"/>
-											<value xsi:type="CE" code="84387000" displayName="asymptomatique"
-												codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+											<value xsi:type="CE" code="162467007" displayName="absence de symptômes"
+												codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED_CT"/>
 										</observation>
 									</entryRelationship>
 									<!-- FR-Certitude -->
