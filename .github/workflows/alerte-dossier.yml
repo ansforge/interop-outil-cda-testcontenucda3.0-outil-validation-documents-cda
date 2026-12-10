@@ -12,8 +12,8 @@ jobs:
       - name: Envoyer l'e-mail d'alerte
         uses: dawidd6/action-send-mail@v3
         with:
-          server_address: smtp.gmail.com # Ex: https://office365.com pour Outlook
-          server_port: 465 # 587 pour Outlook/STARTTLS
+          server_address: smtp.office365.com # Ex: https://office365.com pour Outlook
+          server_port:  587 # pour Outlook/STARTTLS
           username: ${{ secrets.MAIL_USERNAME }}
           password: ${{ secrets.MAIL_PASSWORD }}
           subject: "[GitHub] Mise à jour dans ${{ github.repository }}"
