@@ -18,7 +18,7 @@ jobs:
           password: ${{ secrets.MAIL_PASSWORD }}
           subject: "[GitHub] Mise à jour dans ${{ github.repository }}"
           to: nicolas.arnoux@esante.gouv.fr>
-          from: "Alerte GitHub <nicolas.arnoux@esante.gouv.fr>"
+          from: "Alerte GitHub <dev.nicolas.arnoux@gmail.com>"
           body: |
             Une mise à jour a eu lieu dans le sous-répertoire surveillé.
             
