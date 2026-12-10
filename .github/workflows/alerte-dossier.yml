@@ -1,9 +1,9 @@
 name: Alerte mise à jour sous-répertoire
-
 on:
+  workflow_dispatch: # <--- Ajoute un bouton de test manuel sur GitHub
   push:
     paths:
-      - 'nom-du-sous-repertoire/**' # Surveille ce dossier et tous ses sous-dossiers
+      - 'ExemplesCDA/**' # Surveille ce dossier et tous ses sous-dossiers
 
 jobs:
   envoyer-mail:
