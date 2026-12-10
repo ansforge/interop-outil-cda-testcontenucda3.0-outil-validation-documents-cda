@@ -1,0 +1,29 @@
+name: Alerte mise à jour sous-répertoire
+
+on:
+  push:
+    paths:
+      - 'nom-du-sous-repertoire/**' # Surveille ce dossier et tous ses sous-dossiers
+
+jobs:
+  envoyer-mail:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Envoyer l'e-mail d'alerte
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: https://gmail.com # Ex: https://office365.com pour Outlook
+          server_port: 465 # 587 pour Outlook/STARTTLS
+          username: ${{ secrets.MAIL_USERNAME }}
+          password: ${{ secrets.MAIL_PASSWORD }}
+          subject: "[GitHub] Mise à jour dans ${{ github.repository }}"
+          to: votre.email@exemple.com
+          from: "Alerte GitHub <nicolas.arnoux@esante.gouv.fr>"
+          body: |
+            Une mise à jour a eu lieu dans le sous-répertoire surveillé.
+            
+            Dépôt : ${{ github.repository }}
+            Branche : ${{ github.ref_name }}
+            Auteur : ${{ github.actor }}
+            Voir les détails : ${{ github.event.compare }}
+
