@@ -1,0 +1,29 @@
+name: Alerte mise à jour sous-répertoire
+on:
+  workflow_dispatch: # <--- Ajoute un bouton de test manuel sur GitHub
+  push:
+    paths:
+      - 'ExemplesCDA/**' # Surveille ce dossier et tous ses sous-dossiers
+
+jobs:
+  envoyer-mail:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Envoyer l'e-mail d'alerte
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.office365.com # Ex: https://office365.com pour Outlook
+          server_port:  587 # pour Outlook/STARTTLS
+          username: ${{ secrets.MAIL_USERNAME }}
+          password: ${{ secrets.MAIL_PASSWORD }}
+          subject: "[GitHub] Mise à jour dans ${{ github.repository }}"
+          to: nicolas.arnoux@esante.gouv.fr>
+          from: "Alerte GitHub <dev.nicolas.arnoux@gmail.com>"
+          body: |
+            Une mise à jour a eu lieu dans le sous-répertoire surveillé.
+            
+            Dépôt : ${{ github.repository }}
+            Branche : ${{ github.ref_name }}
+            Auteur : ${{ github.actor }}
+            Voir les détails : ${{ github.event.compare }}
+
