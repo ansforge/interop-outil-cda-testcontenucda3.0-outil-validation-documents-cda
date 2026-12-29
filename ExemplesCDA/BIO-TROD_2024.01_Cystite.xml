@@ -297,7 +297,7 @@
    <documentationOf>
       <serviceEvent classCode="ACT">
          <!-- Pathologie ou substance dépistée -->
-          <code code="N30" displayName="Cystite" codeSystem="2.16.840.1.113883.6.3" codeSystemName="CIM-10"/>
+          <code code="N30" displayName="Cystite" codeSystem="2.16.840.1.113883.6.3" codeSystemName="CIM10FRPMSI"/>
          <!-- Date du test de dépistage -->
          <effectiveTime>
             <low value="20240106113623+0100"/>
@@ -511,7 +511,7 @@
                            <effectiveTime value="20240106113623+0100"/>
                            <!-- Résultat du dépistage : valeur issue du jdv-resultat-depistage-cisis (1.2.250.1.213.1.1.5.761) -->
                            <value xsi:type="CD" code="260385009" displayName="négatif"
-                              codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                              codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED_CT">
                               <originalText><reference value="#resultat-1"/></originalText>
                            </value>  
                            <!-- Entrée FR-Commentaire-ER -->
@@ -550,7 +550,7 @@
                            <effectiveTime value="20240106113623+0100"/>
                            <!-- Résultat du dépistage : valeur issue du jdv-resultat-depistage-cisis (1.2.250.1.213.1.1.5.761) -->
                             <value xsi:type="CD" code="260385009" displayName="négatif"
-                              codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                              codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED_CT">
                               <originalText><reference value="#resultat-2"/></originalText>
                            </value>          
                            <!-- Entrée FR-Commentaire-ER -->
@@ -589,7 +589,7 @@
                            <effectiveTime value="20240106113623+0100"/>
                            <!-- Résultat du dépistage : valeur issue du jdv-resultat-depistage-cisis (1.2.250.1.213.1.1.5.761) -->
                            <value xsi:type="CD" code="260385009" displayName="négatif"
-                              codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                              codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED_CT">
                               <originalText><reference value="#resultat-3"/></originalText>
                            </value>          
                            <!-- Entrée FR-Commentaire-ER -->

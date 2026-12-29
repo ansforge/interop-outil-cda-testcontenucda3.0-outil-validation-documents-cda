@@ -5,9 +5,9 @@
    <ValueSet displayName="jdv-specimen-type-chikungunya-cisis"
              effectiveDate="2026-04-08T00:00:00+01:00"
              id="1.2.250.1.213.1.1.5.837"
-             name="jdvSpecimenTypeChikungunyaCisis"
-             revisionDate="2026-11-20T11:43:59+01:00"
-             title="jDV Specimen Type Chikungunya CISIS"
+             name="JdvSpecimenTypeChikungunyaCisis"
+             revisionDate="2026-12-28T16:54:15+01:00"
+             title="JDV Specimen Type Chikungunya CISIS"
              version="2026-04-08T00:00:00+01:00">
       <ConceptList>
          <Concept code="AMN"

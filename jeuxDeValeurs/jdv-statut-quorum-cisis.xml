@@ -6,9 +6,9 @@
              effectiveDate="2010-01-01T00:00:00+01:00"
              id="1.2.250.1.213.1.1.4.2.281.16"
              name="JdvStatutQuorumCisis"
-             revisionDate="2026-11-20T11:43:59+01:00"
+             revisionDate="2026-12-28T16:54:15+01:00"
              title="JDV Statut Quorum CISIS"
-             version="2010-01-01T00:00:00+01:00">
+             version="2026-11-27T00:00:00+01:00">
       <ConceptList>
          <Concept code="ORG-126"
                   codeSystem="1.2.250.1.213.1.1.4.322"
@@ -18,10 +18,10 @@
                   codeSystem="1.2.250.1.213.1.1.4.322"
                   dateValid="20100101000000"
                   displayName="Quorum non atteint"/>
-         <Concept code="GEN-010"
-                  codeSystem="1.2.250.1.213.1.1.4.322"
-                  dateValid="20100101000000"
-                  displayName="Ne sait pas"/>
+         <Concept code="261665006"
+                  codeSystem="2.16.840.1.113883.6.96"
+                  dateValid="20261127000000"
+                  displayName="inconnu(e)"/>
       </ConceptList>
    </ValueSet>
 </RetrieveValueSetResponse>

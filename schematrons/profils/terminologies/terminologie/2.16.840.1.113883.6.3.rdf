@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rdf:RDF xmlns:atih-cim10="http://data.esante.gouv.fr/atih-cim10#"
          xmlns:dc="http://purl.org/dc/elements/1.1/"
+         xmlns:dct="http://purl.org/dc/terms/"
          xmlns:edg="http://edg.topbraid.solutions/model/"
          xmlns:j.0="http://topbraid.org/swa#"
          xmlns:metadata="http://topbraid.org/metadata#"
@@ -10,7 +11,6 @@
          xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
          xmlns:skos="http://www.w3.org/2004/02/skos/core#"
          xmlns:teamwork="http://topbraid.org/teamwork#"
-         xmlns:terms="http://purl.org/dc/terms/"
          xmlns:xkos="http://rdf-vocabulary.ddialliance.org/xkos#"
          xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
          xml:base="http://data.esante.gouv.fr/atih/cim10">
@@ -189,10 +189,16 @@
       <skos:notation>V44.43</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Q35.0</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>D50.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V92.34</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M70.91</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>D86.2</skos:notation>
@@ -457,6 +463,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X19.50</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>U81.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>C80</skos:notation>
@@ -955,6 +964,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X32.24</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>U81.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M47.05</skos:notation>
@@ -3513,6 +3525,9 @@
       <skos:notation>Z36.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Q35.6</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X08.12</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -3720,6 +3735,9 @@
       <skos:notation>M83.25</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Q35.8</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X21.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -3900,6 +3918,9 @@
       <skos:notation>N89</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Q35.2</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W55.61</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -4018,6 +4039,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M83.29</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>Q35.4</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X08.10</skos:notation>
@@ -4140,6 +4164,9 @@
       <skos:notation>M12.17</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X67.63</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>F02.24</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -4156,6 +4183,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X33.0</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>K35.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W55.52</skos:notation>
@@ -4201,6 +4231,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X18.93</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X67.64</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V67.58</skos:notation>
@@ -4296,6 +4329,9 @@
       <skos:notation>X91.41</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X67.61</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V21.34</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -4336,6 +4372,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>K60.3</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X67.62</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>K59.3</skos:notation>
@@ -4479,6 +4518,9 @@
       <skos:notation>K72.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X67.60</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W20.39</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -4614,6 +4656,9 @@
       <skos:notation>V44.62</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>K35.1</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W67.38</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -4713,6 +4758,9 @@
       <skos:notation>X18.98</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X67.69</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V20.93</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -4747,6 +4795,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V20.94</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>K35.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y32.31</skos:notation>
@@ -4873,6 +4924,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y17.950</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X67.68</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>F14.05</skos:notation>
@@ -5080,6 +5134,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W67.30</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M46.48</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>T36.5</skos:notation>
@@ -5970,6 +6027,9 @@
       <skos:notation>M12.05</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X67.51</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>M94.95</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -6046,6 +6106,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>I66.3</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X67.52</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>F90.8</skos:notation>
@@ -6217,6 +6280,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X91.52</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X67.50</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X88.481</skos:notation>
@@ -6600,6 +6666,9 @@
       <skos:notation>O29.4</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>C91.2</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W13.7</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -6639,10 +6708,16 @@
       <skos:notation>W79.72</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X67.59</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V78.94</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>I78.8</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M72.00</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V91.60</skos:notation>
@@ -6795,6 +6870,9 @@
       <skos:notation>W25.6</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X67.58</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W49.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -6933,6 +7011,9 @@
       <skos:notation>X31.58</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Z94.801</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W66.89</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -6970,6 +7051,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>O66.0</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X67.53</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y32.22</skos:notation>
@@ -7030,6 +7114,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>F12.240</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X67.54</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V68.00</skos:notation>
@@ -7150,6 +7237,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>R06.7</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M23.49</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>L03</skos:notation>
@@ -7353,6 +7443,9 @@
       <skos:notation>V33.14</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M23.46</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X78.92</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -7417,6 +7510,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X78.93</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M23.45</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W43.68</skos:notation>
@@ -7497,6 +7593,9 @@
       <skos:notation>R43.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M23.44</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>C17.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -7554,6 +7653,9 @@
       <skos:notation>N85.6</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M23.43</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W05</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -7600,6 +7702,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X91.59</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M23.42</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X44.49</skos:notation>
@@ -7650,6 +7755,9 @@
       <skos:notation>X91.58</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M23.41</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V32.72</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -7678,6 +7786,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>F02.30</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M23.40</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X79.39</skos:notation>
@@ -8721,6 +8832,9 @@
       <skos:notation>Y32.54</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M70.50</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>S47.+0</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -9229,6 +9343,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W18.80</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M24.16</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W66.72</skos:notation>
@@ -10026,6 +10143,9 @@
       <skos:notation>V79.90</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>L41.2</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>M12.29</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -10252,6 +10372,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>J10</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M70.60</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V93.01</skos:notation>
@@ -12060,6 +12183,9 @@
       <skos:notation>X20.78</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>U06</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V32.93</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -12595,6 +12721,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y32.74</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M70.70</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X89.71</skos:notation>
@@ -13944,6 +14073,9 @@
       <skos:notation>S65.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>D76.0</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>C93.7</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -14704,6 +14836,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V45.31</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M71.20</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>P39.0</skos:notation>
@@ -15624,6 +15759,9 @@
       <skos:notation>K57.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X47.5</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X31.99</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -15693,6 +15831,9 @@
       <skos:notation>X31.98</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X47.6</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>M24.25</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -15751,6 +15892,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y20.93</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X47.7</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M24.24</skos:notation>
@@ -16236,6 +16380,9 @@
       <skos:notation>V57.01</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Z22.5</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>A51.4</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -16578,6 +16725,9 @@
       <skos:notation>X65.80</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Y17.79</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V22.38</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -16651,6 +16801,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>K74.1</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>Y17.78</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>K13.7</skos:notation>
@@ -17064,6 +17217,9 @@
       <skos:notation>V82.14</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Y17.71</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>F98.11</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -17089,6 +17245,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>K01.1</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>Y17.70</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>F12.22</skos:notation>
@@ -17169,6 +17328,9 @@
       <skos:notation>G04.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Y17.73</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>K13.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -17224,6 +17386,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>G04.9</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>Y17.72</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X89.58</skos:notation>
@@ -17326,6 +17491,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y30.52</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>Y17.74</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>K13.3</skos:notation>
@@ -17458,6 +17626,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W69.29</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M70.10</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W07.08</skos:notation>
@@ -19317,6 +19488,9 @@
       <skos:notation>E06.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M70.20</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V11.03</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -19842,6 +20016,9 @@
       <skos:notation>X29.60</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M21.60</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>N87.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -20359,6 +20536,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X77.51</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>G90.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W06.51</skos:notation>
@@ -21343,6 +21523,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>D59.4</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M70.30</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W18.69</skos:notation>
@@ -22515,6 +22698,9 @@
       <skos:notation>F01.11</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M31.2</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X54.69</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -22783,6 +22969,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V93.21</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M70.40</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X67.822</skos:notation>
@@ -23169,6 +23358,9 @@
       <skos:notation>V69.28</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>A90</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V92.83</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -23191,6 +23383,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>F12.54</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>A91</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Q98.0</skos:notation>
@@ -24420,6 +24615,9 @@
       <skos:notation>X88.231</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>U89</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>M11.12</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -24460,6 +24658,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M11.13</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>U88</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>S22</skos:notation>
@@ -24726,6 +24927,9 @@
       <skos:notation>W42.29</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X88.70</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X77.21</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -24930,6 +25134,12 @@
       <skos:notation>N73.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>U81</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X88.73</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>J82</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -24993,6 +25203,12 @@
       <skos:notation>F00.01</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>U80</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X88.74</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Y18.51</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -25045,6 +25261,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>N97.1</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X88.71</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>N73.4</skos:notation>
@@ -25108,6 +25327,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>N73.5</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X88.72</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W17.60</skos:notation>
@@ -25246,6 +25468,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W54.13</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X88.78</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W30.43</skos:notation>
@@ -25474,6 +25699,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y31.34</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X88.79</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V93.94</skos:notation>
@@ -27468,6 +27696,9 @@
       <skos:notation>X01.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>C88.1</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Q40.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -27940,6 +28171,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X90.12</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M46.38</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X30.93</skos:notation>
@@ -29010,6 +29244,9 @@
       <skos:notation>W42.09</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X88.50</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Y31.53</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -29172,6 +29409,9 @@
       <skos:notation>R23.4</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X88.53</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Y18.78</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -29223,6 +29463,9 @@
       <skos:notation>Y18.79</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X88.54</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>J61</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -29272,6 +29515,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>L94.9</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X88.51</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>J60</skos:notation>
@@ -29334,6 +29580,9 @@
       <skos:notation>X30.89</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X88.52</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>M23.14</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -29380,6 +29629,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V93.72</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X88.58</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M23.13</skos:notation>
@@ -29653,6 +29905,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M46.03</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X88.59</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X30.80</skos:notation>
@@ -30765,6 +31020,9 @@
       <skos:notation>J70</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X88.61</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Y31.40</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -30808,6 +31066,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V94.00</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X88.62</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y31.41</skos:notation>
@@ -30886,6 +31147,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W64.84</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X88.60</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V12.04</skos:notation>
@@ -31080,6 +31344,9 @@
       <skos:notation>T53.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X88.63</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>T90.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -31122,6 +31389,9 @@
       <skos:notation>W91.6</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X88.64</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Y18.89</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -31138,6 +31408,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V93.61</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X88.69</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M70.00</skos:notation>
@@ -31275,6 +31548,9 @@
       <skos:notation>V69.64</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M46.10</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>O34.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -31339,6 +31615,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>J15.4</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X88.68</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>G99.1</skos:notation>
@@ -32271,6 +32550,9 @@
       <skos:notation>V77.19</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.70</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>G93.5</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -32320,6 +32602,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X71.18</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.71</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>R35</skos:notation>
@@ -33567,6 +33852,9 @@
       <skos:notation>W52.99</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.68</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>P21.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -33628,6 +33916,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W52.98</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.69</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>T91</skos:notation>
@@ -33831,7 +34122,13 @@
       <skos:notation>W28.72</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>G56.4</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X58.31</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.64</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X34.083</skos:notation>
@@ -34029,6 +34326,9 @@
       <skos:notation>H27.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.60</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X34.922</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -34092,6 +34392,9 @@
       <skos:notation>X02.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.61</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X67.158</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -34143,6 +34446,9 @@
       <skos:notation>Z43.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.62</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W28.78</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -34180,6 +34486,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Z43.7</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.63</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>G32.8</skos:notation>
@@ -35304,6 +35613,9 @@
       <skos:notation>X34.092</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M91.80</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X47.184</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -35376,6 +35688,9 @@
       <skos:notation>W04.99</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.58</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X34.093</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -35386,6 +35701,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W30.02</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.59</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>C96.4</skos:notation>
@@ -35451,6 +35769,9 @@
       <skos:notation>M80.49</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>C96.3</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>S46.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -35506,6 +35827,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X47.189</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.52</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>L12.9</skos:notation>
@@ -35568,6 +35892,9 @@
       <skos:notation>X58.42</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.53</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>C60.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -35587,6 +35914,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y17.03</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>C96.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X34.098</skos:notation>
@@ -35623,6 +35953,12 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X67.149</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.54</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>C84.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V76.79</skos:notation>
@@ -35674,6 +36010,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X58.44</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>C84.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V76.78</skos:notation>
@@ -35874,6 +36213,9 @@
       <skos:notation>W04.91</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.50</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>J94.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -35962,6 +36304,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M80.41</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.51</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>R70-R79</skos:notation>
@@ -36930,6 +37275,9 @@
       <skos:notation>N05.6</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.48</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Q04.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -37003,6 +37351,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>N05.5</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.49</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X46.82</skos:notation>
@@ -37264,6 +37615,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V52.94</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.44</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>N29.8</skos:notation>
@@ -37572,6 +37926,9 @@
       <skos:notation>X71.33</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.40</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>I23.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -37650,6 +38007,9 @@
       <skos:notation>X71.32</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.41</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>E89.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -37707,6 +38067,9 @@
       <skos:notation>N91.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.42</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X47.179</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -37758,6 +38121,9 @@
       <skos:notation>X49.690</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M91.90</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X10.70</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -37765,6 +38131,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X34.943</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.43</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X47.178</skos:notation>
@@ -38727,6 +39096,9 @@
       <skos:notation>T83</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>I84</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>H40.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -39165,6 +39537,9 @@
       <skos:notation>X46.91</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.38</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W05.59</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -39199,6 +39574,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V65.13</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.39</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>K77.8</skos:notation>
@@ -39300,6 +39678,9 @@
       <skos:notation>X34.950</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.32</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>F23.01</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -39384,6 +39765,9 @@
       <skos:notation>V18.03</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.33</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Y29.00</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -39448,6 +39832,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X47.163</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.34</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W52.60</skos:notation>
@@ -39675,6 +40062,9 @@
       <skos:notation>V41.63</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.30</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>K28.5</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -39733,6 +40123,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X82.63</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.31</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X71.22</skos:notation>
@@ -40713,6 +41106,9 @@
       <skos:notation>V54.24</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Q31.4</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X45.72</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -41032,6 +41428,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V18.21</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M91.30</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W52.44</skos:notation>
@@ -42300,6 +42699,9 @@
       <skos:notation>X70.28</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>K51.1</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>K14.6</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -43137,6 +43539,9 @@
       <skos:notation>X82.02</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>I84.1</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>A56.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -43212,6 +43617,9 @@
       <skos:notation>M19.97</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>I84.0</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>D33.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -43273,6 +43681,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W83.68</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>I84.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>D69.0</skos:notation>
@@ -43350,6 +43761,9 @@
       <skos:notation>M19.99</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>I84.2</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>I60.7</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -43416,6 +43830,9 @@
       <skos:notation>X45.93</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>I84.5</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>I60.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -43477,6 +43894,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X45.94</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>I84.4</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V29.64</skos:notation>
@@ -43575,6 +43995,9 @@
       <skos:notation>V29.61</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>I84.7</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>M19.94</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -43647,6 +44070,9 @@
       <skos:notation>Y30.00</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>I84.6</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W04.52</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -43705,6 +44131,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X69.40</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>I84.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X35.32</skos:notation>
@@ -43768,6 +44197,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X11.88</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>I84.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W64.18</skos:notation>
@@ -44163,6 +44595,9 @@
       <skos:notation>X90.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Y17.53</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>M08.87</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -44209,6 +44644,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X77.5</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>Y17.52</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X90.4</skos:notation>
@@ -44359,6 +44797,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W40.43</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>Y17.54</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X90.2</skos:notation>
@@ -44517,6 +44958,9 @@
       <skos:notation>W26.890</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Y17.59</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>M10.14</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -44584,6 +45028,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X41.9</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>Y17.58</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M10.15</skos:notation>
@@ -45159,6 +45606,9 @@
       <skos:notation>X12.04</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Y17.51</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W51.89</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -45235,6 +45685,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W28.09</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>Y17.50</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X46.32</skos:notation>
@@ -46353,6 +46806,9 @@
       <skos:notation>X70.48</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Y17.64</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>P07</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -46482,6 +46938,9 @@
       <skos:notation>M10.00</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Y17.69</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>O86.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -46528,6 +46987,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M10.01</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>Y17.68</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>O86.2</skos:notation>
@@ -46935,6 +47397,9 @@
       <skos:notation>M79.32</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Y17.61</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X22.94</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -46998,6 +47463,9 @@
       <skos:notation>M79.33</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Y17.60</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>O98.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -47052,6 +47520,9 @@
       <skos:notation>W45.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Y17.63</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X46.43</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -47104,6 +47575,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M79.31</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>Y17.62</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X46.44</skos:notation>
@@ -47272,6 +47746,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>S02.30</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M21.40</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W05.12</skos:notation>
@@ -47742,6 +48219,9 @@
       <skos:notation>C62.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.78</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W27.82</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -47817,6 +48297,9 @@
       <skos:notation>X81.83</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.79</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>C62.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -47845,6 +48328,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V42.49</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.72</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>C25.3</skos:notation>
@@ -47895,6 +48381,9 @@
       <skos:notation>X58.22</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.73</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Y29.40</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -47941,6 +48430,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X47.123</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.74</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>C49.2</skos:notation>
@@ -48469,6 +48961,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W52.02</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>I20.0+0</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>F02.2</skos:notation>
@@ -49752,6 +50247,9 @@
       <skos:notation>Y15.34</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M54.58</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>A39.4</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -50601,6 +51099,9 @@
       <skos:notation>V06.90</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M91.00</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>I39.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -51082,6 +51583,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V43.08</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>R65.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y18.3</skos:notation>
@@ -51924,6 +52428,9 @@
       <skos:notation>X70.13</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>C94.1</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>F10.00</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -52491,6 +52998,9 @@
       <skos:notation>V54.49</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M07.20</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W04.39</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -52597,6 +53107,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X49.610</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M91.10</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y31.8</skos:notation>
@@ -53943,6 +54456,9 @@
       <skos:notation>W38.82</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M66.00</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V19.32</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -54376,6 +54892,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W85.09</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M91.20</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X92.70</skos:notation>
@@ -55368,6 +55887,9 @@
       <skos:notation>Y17.024</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>C94.5</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X32.71</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -55414,6 +55936,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X57.43</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X67.6</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>C82.7</skos:notation>
@@ -55504,6 +56029,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X80.1</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X67.5</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M07.17</skos:notation>
@@ -55639,6 +56167,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X57.44</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X67.7</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M54.23</skos:notation>
@@ -56235,6 +56766,9 @@
       <skos:notation>X06.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.68</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W02.99</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -56301,6 +56835,9 @@
       <skos:notation>X80.59</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.69</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X79.71</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -56334,6 +56871,9 @@
       <skos:notation>T46.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M77.40</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>T22.7</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -56362,6 +56902,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X79.70</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.28</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W73.33</skos:notation>
@@ -56401,6 +56944,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X06.6</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.29</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W73.32</skos:notation>
@@ -56625,6 +57171,9 @@
       <skos:notation>V32.21</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.71</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>I25.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -56638,6 +57187,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>F01.801</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.24</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y05.40</skos:notation>
@@ -56701,6 +57253,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y32</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.72</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V32.20</skos:notation>
@@ -56787,6 +57342,9 @@
       <skos:notation>V80.01</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.73</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>I25.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -56851,6 +57409,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V80.02</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.74</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y16.18</skos:notation>
@@ -56922,6 +57483,9 @@
       <skos:notation>X10.53</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.20</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>I01.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -56989,6 +57553,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M07.45</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.21</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>C38</skos:notation>
@@ -57063,6 +57630,9 @@
       <skos:notation>X10.51</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.22</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>P01.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -57108,6 +57678,9 @@
       <skos:notation>Y05.41</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.78</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W85.19</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -57127,6 +57700,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X79.62</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.23</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Z99.2</skos:notation>
@@ -57561,6 +58137,9 @@
       <skos:notation>M71.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.70</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Y16.14</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -57717,6 +58296,9 @@
       <skos:notation>M54.81</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X67.73</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V20.41</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -57787,6 +58369,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M54.82</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X67.74</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y28.03</skos:notation>
@@ -57912,6 +58497,9 @@
       <skos:notation>X44.69</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X67.71</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>M90.22</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -57982,6 +58570,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M90.20</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X67.72</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y28.01</skos:notation>
@@ -58122,6 +58713,9 @@
       <skos:notation>W14.74</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X67.70</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>P50.5</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -58248,6 +58842,9 @@
       <skos:notation>W73.41</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.79</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W02.88</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -58267,6 +58864,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W27.12</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M77.50</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M43.56</skos:notation>
@@ -58449,6 +59049,9 @@
       <skos:notation>W38.64</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X67.79</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>H91.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -58468,6 +59071,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M43.59</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>H54.7</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W60.1</skos:notation>
@@ -58713,6 +59319,9 @@
       <skos:notation>B37.6</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X67.78</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X34.19</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -58729,6 +59338,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V32.02</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M43.58</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>H54.6</skos:notation>
@@ -59056,6 +59668,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X88.869</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>I98.20</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y04.99</skos:notation>
@@ -59578,6 +60193,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M89.32</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>I98.29</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>N41</skos:notation>
@@ -60294,6 +60912,9 @@
       <skos:notation>X47.303</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.43</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X21.82</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -60352,6 +60973,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X44.70</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.44</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X79.92</skos:notation>
@@ -60576,6 +61200,9 @@
       <skos:notation>K80.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.48</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X34.06</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -60628,6 +61255,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X79.91</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.49</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X81.11</skos:notation>
@@ -60888,6 +61518,9 @@
       <skos:notation>F48.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.50</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W85.39</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -60942,6 +61575,9 @@
       <skos:notation>V32.41</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.51</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V78.62</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -60979,6 +61615,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X80.74</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.52</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W26.810</skos:notation>
@@ -61050,6 +61689,9 @@
       <skos:notation>W11.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.53</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>E79</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -61105,6 +61747,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W11.2</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.54</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>E78</skos:notation>
@@ -61896,6 +62541,9 @@
       <skos:notation>S82.71</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M54.61</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>A17.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -61972,6 +62620,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V27.5</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M54.62</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V40.1</skos:notation>
@@ -62397,6 +63048,9 @@
       <skos:notation>M07.55</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.58</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X79.82</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -62464,6 +63118,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X80.69</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.59</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V40.9</skos:notation>
@@ -62793,6 +63450,9 @@
       <skos:notation>Y20</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.60</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Y27.81</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -62848,6 +63508,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X57.01</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.61</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X79.79</skos:notation>
@@ -62946,6 +63609,9 @@
       <skos:notation>Y53.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.62</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>I62.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -63007,6 +63673,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X80.61</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.63</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W26.821</skos:notation>
@@ -63100,6 +63769,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V78.51</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.64</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>C26</skos:notation>
@@ -63441,6 +64113,9 @@
       <skos:notation>W85.44</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M54.66</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Y04.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -63499,6 +64174,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X22.19</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M54.67</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y04.4</skos:notation>
@@ -63577,6 +64255,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y16.49</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M54.68</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y04.5</skos:notation>
@@ -63876,6 +64557,9 @@
       <skos:notation>W73.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.28</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V50.60</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -63922,6 +64606,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X49.810</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.29</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V74.30</skos:notation>
@@ -64395,6 +65082,9 @@
       <skos:notation>W50.42</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>E66.80</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W73.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -64458,6 +65148,9 @@
       <skos:notation>W50.43</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.20</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W02.51</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -64503,7 +65196,13 @@
       <skos:notation>W25.89</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M76.60</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W02.50</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>E66.82</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y01.80</skos:notation>
@@ -64513,6 +65212,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V26.48</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.21</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>S40.7</skos:notation>
@@ -64557,7 +65259,13 @@
       <skos:notation>W50.41</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>E66.81</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>B94.0</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.22</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>O31.2</skos:notation>
@@ -64624,6 +65332,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V74.32</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.23</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X97.29</skos:notation>
@@ -64699,6 +65410,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>F78.9</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.24</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X97.28</skos:notation>
@@ -65037,6 +65751,9 @@
       <skos:notation>F02.112</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M77.00</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Y13.72</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -65244,6 +65961,9 @@
       <skos:notation>Y14.14</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M53.39</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>O92.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -65284,6 +66004,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X96.98</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.30</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>J38.6</skos:notation>
@@ -65691,6 +66414,9 @@
       <skos:notation>V14.58</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M53.30</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V62.41</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -65800,6 +66526,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>B33.2</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.39</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>G25.2</skos:notation>
@@ -65929,6 +66658,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V38.18</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>K58.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>F19.06</skos:notation>
@@ -66324,6 +67056,9 @@
       <skos:notation>W25.99</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M76.70</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W74.21</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -66343,6 +67078,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V37.79</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.31</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V26.34</skos:notation>
@@ -66399,6 +67137,9 @@
       <skos:notation>X14.18</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>K58.0</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V38.10</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -66421,6 +67162,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V37.78</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.32</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>T11.4</skos:notation>
@@ -66492,6 +67236,9 @@
       <skos:notation>V50.79</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.33</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>G50.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -66541,6 +67288,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>T35.1</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.34</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>T11.6</skos:notation>
@@ -66771,6 +67521,9 @@
       <skos:notation>V50.74</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.38</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X97.38</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -66880,6 +67633,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V62.52</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M77.10</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>T47.5</skos:notation>
@@ -67035,6 +67791,9 @@
       <skos:notation>E71.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>B59</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>T59.4</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -67143,6 +67902,9 @@
       <skos:notation>W14.28</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.40</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>T35.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -67201,6 +67963,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X50.33</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.41</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W12.0</skos:notation>
@@ -67270,6 +68035,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V85.64</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.42</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M53.28</skos:notation>
@@ -69213,6 +69981,9 @@
       <skos:notation>X49.68</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M76.87</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X25.51</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -69306,6 +70077,9 @@
       <skos:notation>A37.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M77.20</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Y52.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -69340,6 +70114,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y76.3</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M76.89</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>F43.23</skos:notation>
@@ -70068,6 +70845,9 @@
       <skos:notation>V26.52</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.18</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X37.22</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -70129,6 +70909,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V49.80</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.19</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X13.58</skos:notation>
@@ -70410,6 +71193,9 @@
       <skos:notation>X36.81</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>E66.92</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V74.00</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -70453,6 +71239,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W74.44</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>E66.91</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M89.19</skos:notation>
@@ -70512,6 +71301,9 @@
       <skos:notation>W74.43</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M89.18</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X25.38</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -70548,6 +71340,9 @@
       <skos:notation>V38.32</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M76.97</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>F20.10</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -70570,6 +71365,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V26.59</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.10</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X67.3+0</skos:notation>
@@ -70641,6 +71439,9 @@
       <skos:notation>F43.28</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.11</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W02.68</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -70686,6 +71487,9 @@
       <skos:notation>D14.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.12</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V50.52</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -70719,7 +71523,13 @@
       <skos:notation>F20.15</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>E66.90</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V50.51</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.13</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V50.50</skos:notation>
@@ -70753,6 +71563,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X97.14</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.14</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V61.94</skos:notation>
@@ -70998,6 +71811,9 @@
       <skos:notation>W74.52</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M77.30</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X47.3+4</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -71023,6 +71839,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W25.84</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>Z74.00</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M76.99</skos:notation>
@@ -71062,6 +71881,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X02.24</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M53.03</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V85.40</skos:notation>
@@ -71338,6 +72160,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X49.78</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>D75.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X37.13</skos:notation>
@@ -71863,6 +72688,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X02.81</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M88.00</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Z96.7</skos:notation>
@@ -72612,6 +73440,9 @@
       <skos:notation>W36.90</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M99.50</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V97.28</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -72843,6 +73674,9 @@
       <skos:notation>V14.94</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M76.20</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>M54.14</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -72883,6 +73717,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V38.72</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M99.54</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W37.23</skos:notation>
@@ -73167,6 +74004,9 @@
       <skos:notation>X83.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.5</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X84.71</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -73231,6 +74071,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M06.29</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.4</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>K22</skos:notation>
@@ -73300,6 +74143,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X58.4</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M87</skos:notation>
@@ -73384,6 +74230,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X10.7</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Z23.4</skos:notation>
@@ -73623,6 +74472,9 @@
       <skos:notation>V96.92</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X34.7</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W50.04</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -73678,6 +74530,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M06.27</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X34.6</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V23</skos:notation>
@@ -74115,6 +74970,9 @@
       <skos:notation>K40</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M65.40</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>M01.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -74494,6 +75352,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M62.0</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M76.30</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V15.41</skos:notation>
@@ -74934,6 +75795,9 @@
       <skos:notation>W36.99</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>R26.80</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W25.62</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -74974,6 +75838,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>S54.2</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M99.49</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X26.40</skos:notation>
@@ -75274,6 +76141,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X84.88</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M76.35</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W60.92</skos:notation>
@@ -75660,6 +76530,9 @@
       <skos:notation>Y26.53</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.6</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W02.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -75714,6 +76587,9 @@
       <skos:notation>W99.5</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.5</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W02.39</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -75766,6 +76642,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V63.08</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M65.30</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M72</skos:notation>
@@ -75882,6 +76761,9 @@
       <skos:notation>X37.78</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.7</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V74.51</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -75945,6 +76827,9 @@
       <skos:notation>X96.29</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.2</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>S52.10</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -75984,6 +76869,9 @@
       <skos:notation>X37.72</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>W26.1</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W02.6</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -76006,6 +76894,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M99.71</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.4</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Q97.8</skos:notation>
@@ -76044,6 +76935,9 @@
       <skos:notation>Q97.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M99.70</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X02.60</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -76057,6 +76951,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X37.74</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>W26.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W14.5</skos:notation>
@@ -76243,6 +77140,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W75.13</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M99.74</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y17.863</skos:notation>
@@ -76708,6 +77608,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W14.19</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M76.40</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>J85.0</skos:notation>
@@ -78339,6 +79242,9 @@
       <skos:notation>B60.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M99.64</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X88.1+3</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -78609,6 +79515,9 @@
       <skos:notation>T13.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M99.69</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>O06.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -78631,6 +79540,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V39.12</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M76.50</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>B96.7</skos:notation>
@@ -80286,6 +81198,9 @@
       <skos:notation>X47.982</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X47.79</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Q51.6</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -81495,6 +82410,9 @@
       <skos:notation>Y49.4</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>C80.+0</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>C51.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -82411,6 +83329,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V86.92</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>G83.8+0</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V15.91</skos:notation>
@@ -84831,6 +85752,9 @@
       <skos:notation>F03.+40</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>G83.8+8</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X95.51</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -85413,6 +86337,9 @@
       <skos:notation>B43.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Z51.02</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X00.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -85549,6 +86476,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W13.31</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M76.00</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Z83.72</skos:notation>
@@ -87109,6 +88039,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V63.59</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M76.10</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X60.71</skos:notation>
@@ -90189,6 +91122,9 @@
       <skos:notation>V17.02</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X47.50</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Z80.804</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -90408,6 +91344,9 @@
       <skos:notation>X71.41</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X47.54</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>R85.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -90465,6 +91404,9 @@
       <skos:notation>X47.099</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X47.53</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>S37.81</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -90499,6 +91441,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W12.23</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X47.52</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Z80.802</skos:notation>
@@ -90556,6 +91501,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X01.68</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X47.51</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Z80.803</skos:notation>
@@ -91686,6 +92634,9 @@
       <skos:notation>K91</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X47.58</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X94.69</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -92124,6 +93075,9 @@
       <skos:notation>Y25.32</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X47.59</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>M87.02</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -92149,6 +93103,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W12.53</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X47.62</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X94.72</skos:notation>
@@ -92199,6 +93156,9 @@
       <skos:notation>W12.52</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X47.61</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>N98.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -92233,6 +93193,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V33.1</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X47.60</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>D00.0</skos:notation>
@@ -92472,6 +93435,9 @@
       <skos:notation>C41.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X47.64</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X71.79</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -92509,6 +93475,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X47.922</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X47.63</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V17.13</skos:notation>
@@ -93660,6 +94629,9 @@
       <skos:notation>M87.12</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X47.69</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V52.51</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -93715,6 +94687,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X60.22</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X47.68</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W24.11</skos:notation>
@@ -94032,6 +95007,9 @@
       <skos:notation>W12.41</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X47.74</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W76.58</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -94078,6 +95056,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>S32.7</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X47.73</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W12.40</skos:notation>
@@ -94129,6 +95110,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>S56.7</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X47.72</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W01.09</skos:notation>
@@ -94215,6 +95199,9 @@
       <skos:notation>S56.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X47.71</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X94.83</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -94264,6 +95251,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V17.22</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X47.78</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>S44.1</skos:notation>
@@ -94672,6 +95662,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>S56.0</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X47.70</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>F17.30</skos:notation>
@@ -95157,6 +96150,9 @@
       <skos:notation>W99.93</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>R50.1</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V95.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -95347,6 +96343,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W99.94</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>R50.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X40.90</skos:notation>
@@ -100623,6 +101622,9 @@
       <skos:notation>X27.91</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>C85.0</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X88.16</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -101151,6 +102153,9 @@
       <skos:notation>X04.72</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>X88.6</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X53.43</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -101221,6 +102226,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X47.029</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X88.7</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X53.42</skos:notation>
@@ -101344,6 +102352,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V35.51</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>X88.5</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y09.61</skos:notation>
@@ -103909,6 +104920,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>O75.7</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M85.20</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>S60.8</skos:notation>
@@ -109680,6 +110694,9 @@
       <skos:notation>X63.92</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>D46.3</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X76.12</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -111036,6 +112053,9 @@
       <skos:notation>M47.97</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M72.53</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W34.03</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -111085,6 +112105,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X39.19</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M72.52</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>H06.0</skos:notation>
@@ -111147,6 +112170,9 @@
       <skos:notation>H06.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M72.51</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X26.90</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -111201,6 +112227,9 @@
       <skos:notation>H06.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M72.50</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W34.04</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -111238,6 +112267,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V37.00</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M72.57</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>H06.3</skos:notation>
@@ -111300,6 +112332,12 @@
       <skos:notation>V61.22</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M72.58</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M72.56</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>M61.09</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -111355,6 +112393,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Z03.2</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M72.55</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V13.38</skos:notation>
@@ -111427,6 +112468,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V61.24</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M72.54</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M47.96</skos:notation>
@@ -111793,6 +112837,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X49.501</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M72.59</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M25.07</skos:notation>
@@ -112785,6 +113832,9 @@
       <skos:notation>X87.13</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M48.28</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>L03.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -113124,6 +114174,9 @@
       <skos:notation>Q68.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M13.09</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V61.38</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -113254,6 +114307,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X51.61</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>C93.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X29.8</skos:notation>
@@ -113610,6 +114666,9 @@
       <skos:notation>X74.73</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>U89.9</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Q44.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -113689,6 +114748,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M48.40</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>U89.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M00.86</skos:notation>
@@ -116904,6 +117966,9 @@
       <skos:notation>Q81.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>E66.12</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>R52.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -117246,6 +118311,9 @@
       <skos:notation>I63.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>E66.11</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>R52.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -117253,6 +118321,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W91.23</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>E66.10</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y22.02</skos:notation>
@@ -117574,6 +118645,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X51.83</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M24.70</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M01.44</skos:notation>
@@ -119088,6 +120162,9 @@
       <skos:notation>W33.50</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>E66.01</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X67.212</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -119137,6 +120214,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W09.1</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>E66.00</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>N33.0</skos:notation>
@@ -119281,6 +120361,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M72.90</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>E66.02</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X87.01</skos:notation>
@@ -120225,6 +121308,9 @@
       <skos:notation>Y10.48</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M72.10</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Y21.94</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -120561,6 +121647,9 @@
       <skos:notation>X28.09</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Y17.5</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>K29.8</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -120649,6 +121738,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X51.02</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>Y17.6</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V26.08</skos:notation>
@@ -120766,6 +121858,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W67.99</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>Y17.7</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y42.1</skos:notation>
@@ -121389,6 +122484,9 @@
       <skos:notation>Q71.4</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>C83.6</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Y05.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -121500,6 +122598,9 @@
       <skos:notation>K29.5</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>C95.2</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>M61.48</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -121585,6 +122686,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X62.61</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>C83.4</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>D64</skos:notation>
@@ -121804,6 +122908,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X62.63</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>C83.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X47.462</skos:notation>
@@ -122269,6 +123376,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W56.48</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M72.20</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M01.67</skos:notation>
@@ -123078,6 +124188,9 @@
       <skos:notation>X15.84</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>N18.0</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X74.24</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -123552,6 +124665,9 @@
       <skos:notation>N92.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>N18.8</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X67.234</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -123673,6 +124789,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W91.33</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>E66.20</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W32.90</skos:notation>
@@ -123954,6 +125073,9 @@
       <skos:notation>X16.28</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>E66.22</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Y00.00</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -123964,6 +125086,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W91.34</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>E66.21</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>D73</skos:notation>
@@ -124012,6 +125137,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y33.70</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>Z49.4</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>S98.0</skos:notation>
@@ -124123,6 +125251,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>S37.8</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>Z49.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X50.90</skos:notation>
@@ -124419,6 +125550,9 @@
       <skos:notation>H04.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M72.33</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>O41.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -124509,6 +125643,9 @@
       <skos:notation>X39.39</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M72.32</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Y10.63</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -124591,6 +125728,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>S98.2</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M72.31</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M25.25</skos:notation>
@@ -124701,7 +125841,13 @@
       <skos:notation>Z98.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M25.26</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W78.84</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M72.30</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Y10.61</skos:notation>
@@ -124830,6 +125976,9 @@
       <skos:notation>V26.22</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M72.38</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>H65.4</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -124890,10 +126039,16 @@
       <skos:notation>V26.21</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M72.37</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W08.80</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V95.88</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M72.35</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M25.29</skos:notation>
@@ -124977,7 +126132,13 @@
       <skos:notation>M13.83</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M72.36</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W08.81</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M72.34</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Z50.8</skos:notation>
@@ -125256,6 +126417,9 @@
       <skos:notation>W67.79</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>Z49.5</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Z50.4</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -125320,6 +126484,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X04.23</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>M72.39</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>S62.3</skos:notation>
@@ -126759,6 +127926,9 @@
       <skos:notation>X04.30</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>U80.0</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W32.74</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -126792,6 +127962,9 @@
       <skos:notation>Z85.804</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M25.36</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W78.94</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -126817,6 +127990,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W68.09</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>U80.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X86.19</skos:notation>
@@ -127323,6 +128499,9 @@
       <skos:notation>X04.38</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>U80.8</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W44.40</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -127440,6 +128619,9 @@
       <skos:notation>P24.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M72.5</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>P00.6</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -127450,6 +128632,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>Z55</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>U06.0</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W26.958</skos:notation>
@@ -127566,6 +128751,9 @@
       <skos:notation>M83.88</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>M72.3</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>W67.64</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -127573,6 +128761,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>W44.41</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>U06.2</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X15.61</skos:notation>
@@ -127636,6 +128827,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>M72.2</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>U06.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X74.48</skos:notation>
@@ -127710,6 +128904,9 @@
       <skos:notation>M72.1</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>U06.4</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X15.63</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -127779,6 +128976,9 @@
       <skos:notation>W67.61</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>U06.3</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>X15.62</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -127828,6 +129028,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X51.34</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>U06.6</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>P00.4</skos:notation>
@@ -127887,6 +129090,9 @@
       <skos:notation>P00.3</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>U06.5</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>Z56</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -127941,6 +129147,9 @@
       <skos:notation>X86.20</skos:notation>
    </rdf:Description>
    <rdf:Description>
+      <skos:notation>U06.8</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
       <skos:notation>V14.44</skos:notation>
    </rdf:Description>
    <rdf:Description>
@@ -127984,6 +129193,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X62.78</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>U06.7</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X97.64</skos:notation>
@@ -128119,6 +129331,9 @@
    </rdf:Description>
    <rdf:Description>
       <skos:notation>X86.21</skos:notation>
+   </rdf:Description>
+   <rdf:Description>
+      <skos:notation>U06.9</skos:notation>
    </rdf:Description>
    <rdf:Description>
       <skos:notation>V14.43</skos:notation>

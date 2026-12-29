@@ -32,7 +32,6 @@
 <rdf:Description><skos:notation>GEN-005</skos:notation></rdf:Description>
 <rdf:Description><skos:notation>GEN-006</skos:notation></rdf:Description>
 <rdf:Description><skos:notation>GEN-007</skos:notation></rdf:Description>
-<rdf:Description><skos:notation>GEN-010</skos:notation></rdf:Description>
 <rdf:Description><skos:notation>GEN-011</skos:notation></rdf:Description>
 <rdf:Description><skos:notation>GEN-012</skos:notation></rdf:Description>
 <rdf:Description><skos:notation>GEN-013</skos:notation></rdf:Description>
@@ -1397,7 +1396,6 @@
 <rdf:Description><skos:notation>MED-1336</skos:notation></rdf:Description>
 <rdf:Description><skos:notation>MED-1337</skos:notation></rdf:Description>
 <rdf:Description><skos:notation>MED-1338</skos:notation></rdf:Description>
-<rdf:Description><skos:notation>MED-1339</skos:notation></rdf:Description>
 <rdf:Description><skos:notation>MED-1340</skos:notation></rdf:Description>
 <rdf:Description><skos:notation>MED-1341</skos:notation></rdf:Description>
 <rdf:Description><skos:notation>MED-1342</skos:notation></rdf:Description>
@@ -1617,7 +1615,6 @@
 <rdf:Description><skos:notation>PAT-063</skos:notation></rdf:Description>
 <rdf:Description><skos:notation>PAT-064</skos:notation></rdf:Description>
 <rdf:Description><skos:notation>PAT-065</skos:notation></rdf:Description>
-
 
 
 </rdf:RDF>

@@ -6,7 +6,7 @@
              effectiveDate="2010-01-01T00:00:00+01:00"
              id="1.2.250.1.213.1.1.5.121"
              name="JdvCauseAccidentDomestiqueCisis"
-             revisionDate="2026-11-20T11:43:59+01:00"
+             revisionDate="2026-12-28T16:54:15+01:00"
              title="JDV Cause Accident Domestique CISIS"
              version="2023-06-12T00:00:00+01:00">
       <ConceptList>
@@ -21,7 +21,7 @@
          <Concept code="NE61"
                   codeSystem="2.16.840.1.113883.6.347"
                   dateValid="20230612000000"
-                  displayName="Effets nocifs ou exposition à des substances nocives, principalement d'origine nonmédicinale, non classés ailleurs"/>
+                  displayName="Effets nocifs ou exposition à des substances nocives, principalement d'origine non médicinale, non classés ailleurs"/>
          <Concept code="GEN-092.01.13"
                   codeSystem="1.2.250.1.213.1.1.4.322"
                   dateValid="20230202000000"
