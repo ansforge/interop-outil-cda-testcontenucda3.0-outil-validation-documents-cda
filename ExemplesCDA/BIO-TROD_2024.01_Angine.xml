@@ -40,6 +40,7 @@
    <id root="1.2.250.1.213.1.1.1.59.2024.1.1"/>
    <!-- Code du document -->
    <code code="96173-0" displayName="Test rapide d'orientation diagnostique" codeSystem="2.16.840.1.113883.6.1"/>
+   
    <!-- Titre du document -->
    <title>Test rapide d'orientation diagnostique : TROD Angine</title>
    <!-- Date de production du document -->
